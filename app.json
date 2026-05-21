@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Animal Friends",
+    "slug": "animal-friends-toddler",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF8F5"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.toddler.animalfriends"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF8F5"
+      },
+      "package": "com.toddler.animalfriends"
+    },
+    "plugins": []
+  }
+}

@@ -1,0 +1,16 @@
+export const COLORS = {
+  background: '#FFF8F5',
+  pink: '#FFB3C6',
+  lavender: '#D4C5F0',
+  mint: '#B8EACD',
+  peach: '#FFD4A3',
+  sky: '#B3D9FF',
+  yellow: '#FFF3A3',
+  lilac: '#E8C5F0',
+  rose: '#FFCDD5',
+  sage: '#C5E8C5',
+  cream: '#FFF0D4',
+  periwinkle: '#C5CFF0',
+  text: '#5C4A6E',
+  textLight: '#8B7BAD',
+};
